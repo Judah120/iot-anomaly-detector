@@ -133,7 +133,7 @@ st.sidebar.markdown("---")
 st.sidebar.markdown(
     "📄 **Paper:** [Deploying Isolation Forest at the Edge](https://doi.org/10.13140/RG.2.2.23518.14408)  \n"
     "👤 **Author:** Judah Idowu  \n"
-    "🔗 **GitHub:** [judahidowu](https://github.com/judahidowu)"
+    "🔗 **GitHub:** [Judah120](https://github.com/Judah120)"
 )
 
 # ---------------------------------------------------------------------------

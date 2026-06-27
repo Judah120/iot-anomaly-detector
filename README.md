@@ -2,10 +2,10 @@
 
 > Streamlit companion app for the published paper, making the research interactive and accessible.
 
-**Author:** Judah Idowu · [judahidowu.lovable.app](https://judahidowu.lovable.app) · [LinkedIn](https://linkedin.com/in/judah-idowu)  
+**Author:** Judah Idowu · [LinkedIn](https://linkedin.com/in/judah-idowu)  
 **Paper:** [Deploying Isolation Forest at the Edge: A Synthetic Data-driven Approach for Real-time IoT Anomaly Detection](https://doi.org/10.13140/RG.2.2.23518.14408)  
 **Published:** IRE Journals, Volume 8, Issue 7, January 2025  
-**Related repos:** [ueba-isolation-forest](https://github.com/judahidowu/ueba-isolation-forest) · [llm-injection-detector](https://github.com/judahidowu/llm-injection-detector)
+**Related repos:** [ueba-isolation-forest](https://github.com/Judah120/ueba-isolation-forest) · [llm-injection-detector](https://github.com/Judah120/llm-injection-detector)
 
 ---
 
@@ -34,7 +34,7 @@ The paper addresses the challenge of detecting anomalies in IoT network traffic 
 
 **Model:** Isolation Forest trained on the full dataset with `contamination="auto"`. Anomalies are isolated by their shorter-than-average partition paths in random decision trees.
 
-**Edge simulation:** Python multiprocessing distributes the dataset across multiple simulated edge nodes, each running Isolation Forest locally — emulating real-time distributed detection with reduced latency.
+**Edge simulation:** Python multiprocessing distributes the dataset across multiple simulated edge nodes, each running Isolation Forest locally, emulating real-time distributed detection with reduced latency.
 
 **Key finding:** Isolation Forest is effective for simple anomalies (outliers, drift) but shows limited recall on complex or subtle patterns, motivating hybrid deep learning approaches in future work.
 
@@ -55,7 +55,7 @@ The paper addresses the challenge of detecting anomalies in IoT network traffic 
 ## Quickstart
 
 ```bash
-git clone https://github.com/judahidowu/iot-anomaly-detector
+git clone https://github.com/Judah120/iot-anomaly-detector
 cd iot-anomaly-detector
 pip install -r requirements.txt
 streamlit run app.py
